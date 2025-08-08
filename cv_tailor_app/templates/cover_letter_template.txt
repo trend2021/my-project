@@ -1,0 +1,12 @@
+Dear Hiring Manager,
+
+I am writing to express my interest in the {job_title} position at {company_name}.
+
+My resume highlights my experience in areas such as {cv_summary}. I am confident that my skills in {cv_skills} make me a strong candidate for this role.
+
+I have noticed that your job description emphasizes the importance of {missing_keywords}. I want to assure you that I have experience in these areas as well.
+
+I am excited about the opportunity to join your team and contribute to your success. Thank you for your time and consideration.
+
+Sincerely,
+{name}

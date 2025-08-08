@@ -1,0 +1,20 @@
+John Doe
+Software Engineer
+john.doe@email.com | (123) 456-7890 | linkedin.com/in/johndoe
+
+Summary
+Highly motivated and experienced Software Engineer with a passion for developing innovative solutions. Proficient in Python, Java, and C++.
+
+Experience
+Software Engineer, Tech Corp, 2020-Present
+- Developed and maintained web applications using Python and Django.
+- Collaborated with cross-functional teams to deliver high-quality software.
+
+Education
+B.S. in Computer Science, University of Technology, 2016-2020
+
+Skills
+- Programming Languages: Python, Java, C++, JavaScript
+- Frameworks: Django, Flask, React
+- Databases: PostgreSQL, MongoDB
+- Tools: Git, Docker

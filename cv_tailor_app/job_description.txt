@@ -1,0 +1,15 @@
+Job Title: Senior Python Developer
+
+We are looking for a Senior Python Developer to join our team. The ideal candidate will have experience with Python, Django, and PostgreSQL.
+
+Responsibilities:
+- Design and develop scalable web applications.
+- Work with a team of developers to build new features.
+- Write clean, maintainable code.
+
+Requirements:
+- 5+ years of experience in software development.
+- Strong proficiency in Python.
+- Experience with Django or Flask.
+- Experience with relational databases, such as PostgreSQL.
+- Knowledge of cloud platforms like AWS is a plus.
